@@ -2,14 +2,14 @@ case,kind,t0,t1,x0,x1,y0,y1,value,lo,hi,unit
 normal,material,0,120,0,0.8,0,1,0.012,0.012,0.012,D
 normal,material,0,120,0.8,1,0,1,0.004,0.004,0.004,D
 normal,initial,0,0,0,1,0,1,0.16,0.14,0.18,w
-normal,observation,30,30,0.9,0.9,0.5,0.5,0.11,0.105,0.115,w
+normal,observation,30,30,0.9,0.9,0.5,0.5,0.075,0.025,0.14,w
 normal,vent,0,120,0,1,0,1,0.04,0.04,0.04,h
 normal,release_limit,90,120,0,1,0,1,0.07,0.07,0.07,w
 boundary,material,0,120,0,0.8,0,1,0.012,0.012,0.012,D
 boundary,material,0,120,0.8,1,0,1,0.004,0.004,0.004,D
 boundary,initial,0,0,0,1,0,1,0.21,0.15,0.27,w
-boundary,observation,30,30,0.9,0.9,0.5,0.5,0.13,0.10,0.20,w
-boundary,repeat,60,60,0.9,0.9,0.5,0.5,0.17,0.165,0.175,w
+boundary,observation,30,30,0.9,0.9,0.5,0.5,0.1,0.025,0.23,w
+boundary,repeat,60,60,0.9,0.9,0.5,0.5,0.08,0.04,0.12,w
 boundary,vent,0,70,0,1,0,1,0.04,0.04,0.04,h
 boundary,vent,70,120,0,1,0,1,0.02,0.02,0.02,h
 boundary,release_limit,90,120,0,1,0,1,0.07,0.07,0.07,w
